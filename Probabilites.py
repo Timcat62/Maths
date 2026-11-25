@@ -84,3 +84,11 @@ for i in range(len(liste)//2):
     print("duo : ", a, " et ", b)
 if liste != []:
     print("seul : ", liste[0])
+
+
+
+#8
+
+#1.a. (6 ; 1)
+#b. 1.666...%
+#2. 
