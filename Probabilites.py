@@ -124,3 +124,11 @@ gain_moyen(5, 1)
 
 #10
 
+#11
+
+def compte(lettre, texte):
+    compteur = 0
+    for L in texte.lower():
+        if lettre == texte[L]:
+            compteur = compteur + 1
+    return compteur
