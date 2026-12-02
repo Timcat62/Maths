@@ -132,3 +132,7 @@ def compte(lettre, texte):
         if lettre == texte[L]:
             compteur = compteur + 1
     return compteur
+
+def frequences(texte):
+    tableau = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']
+    for element in tableau:
